@@ -25,7 +25,7 @@
 
 
 <p align="center">
-  <a href="https://palanghan.github.io/PalAnghan.github.io/">
+  <a href="https://palanghan.github.io/PalAnghan.github.io./">
     <img src="https://img.shields.io/badge/🚀_ENTER_MY_3D_PORTFOLIO-ff3cac?style=for-the-badge&labelColor=0d1117" alt="Enter my 3D portfolio" />
   </a>
 </p>
